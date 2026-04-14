@@ -1,0 +1,8 @@
+{
+  "name": "tooldb",
+  "version": "0.1.0",
+  "description": "Personal tool-discovery and experience-cache system. Ships the tool-search skill and the tooldb MCP server together so the skill's prescribed tools (find_tool, record_experience, suggest_recipe, ...) are always available when triggered.",
+  "author": {
+    "name": "Utsav Bansal"
+  }
+}

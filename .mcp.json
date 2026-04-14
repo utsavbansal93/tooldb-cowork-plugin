@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "tooldb": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/utsavbansal93/tooldb",
+        "tooldb-mcp"
+      ],
+      "env": {
+        "TOOLDB_DB_PATH": "${HOME}/.tooldb/tooldb.sqlite",
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      }
+    }
+  }
+}
